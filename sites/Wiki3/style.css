@@ -1,0 +1,26 @@
+body{
+    background-color: white;
+}
+
+h1{
+    font-size: 2em;
+    color: #cc0000;
+}
+
+#WikiLinks ul li{
+    display: block;
+    padding: 5px 20px;
+}
+
+#WikiLinks ul li a{
+    color: #0000FF;
+    text-decoration: underline;
+}
+
+.visited{
+    color: #cc0000 !important;
+}
+
+#WikiLinks ul li a:hover{
+    text-decoration: none;
+}
